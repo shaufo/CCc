@@ -30,5 +30,10 @@ DOMAIN-SUFFIX,qaq.atami.top,DIRECT
 DOMAIN-SUFFIX,chhbuv.cn,DIRECT
 DOMAIN-SUFFIX,poxiao8866.com,DIRECT
 DOMAIN-SUFFIX,52hqb.com,DIRECT
+DOMAIN,fpinit.itunes.apple.com,DIRECT
+DOMAIN,sf-api-token-service.itunes.apple.com,DIRECT
+DOMAIN,bag.itunes.apple.com,DIRECT
+DOMAIN,amp-api-edge.apps.apple.com,DIRECT
+DOMAIN,i-hl.snssdk.com,DIRECT
 DST-PORT,8443,DIRECT
 SRC-PORT,8443,DIRECT
