@@ -36,5 +36,6 @@ DOMAIN,bag.itunes.apple.com,DIRECT
 DOMAIN,amp-api-edge.apps.apple.com,DIRECT
 DOMAIN,i-hl.snssdk.com,DIRECT
 DOMAIN,courier.push.apple.com,DIRECT
+DOMAIN-SUFFIX,apple.com,DIRECT
 DST-PORT,8443,DIRECT
 SRC-PORT,8443,DIRECT
